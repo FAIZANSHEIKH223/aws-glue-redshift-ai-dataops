@@ -1,0 +1,20 @@
+{
+  "project_name": "aws-glue-redshift-ai-dataops",
+  "region": "us-east-1",
+  "bucket": "faizan-glue-redshift-dataops",
+  "glue_database": "dataops_database",
+  "glue_crawler": "dataops-crawler",
+  "glue_job": "dataops-etl-job",
+  "redshift_database": "dataops_dw",
+  "redshift_schema": "analytics",
+  "prefixes": [
+    "raw/employees/",
+    "raw/files/",
+    "raw/files-summary/",
+    "processed/employees/",
+    "processed/files/",
+    "redshift-load/",
+    "temporary/",
+    "ai-reports/"
+  ]
+}
